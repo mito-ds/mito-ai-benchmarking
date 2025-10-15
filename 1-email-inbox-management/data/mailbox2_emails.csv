@@ -1,0 +1,21 @@
+ReceivedTime,SenderName,SenderEmailAddress,FolderName
+2025-05-29 08:45:00,Internal User,internal.user@acme.com,Inbox
+2025-05-29 12:30:00,Team Lead,team.lead@acme.com,Inbox
+2025-05-29 16:15:00,Manager,manager@acme.com,Inbox
+2025-05-30 09:00:00,Developer,developer@acme.com,Inbox
+2025-05-30 13:45:00,Analyst,analyst@acme.com,Inbox
+2025-05-30 17:30:00,Coordinator,coordinator@acme.com,Inbox
+2025-05-31 08:15:00,Supervisor,supervisor@acme.com,Inbox
+2025-05-31 11:30:00,Director,director@acme.com,Inbox
+2025-05-31 15:45:00,VP,vp@acme.com,Inbox
+2025-06-01 07:30:00,CEO,ceo@acme.com,Inbox
+2025-06-01 10:15:00,CTO,cto@acme.com,Inbox
+2025-06-01 14:00:00,CFO,cfo@acme.com,Inbox
+2025-06-02 08:45:00,HR Director,hr@acme.com,Inbox
+2025-06-02 12:00:00,IT Manager,it@acme.com,Inbox
+2025-06-02 16:30:00,Operations,ops@acme.com,Inbox
+2025-06-15 09:45:00,External Vendor,vendor@external.com,Inbox
+2025-06-15 14:15:00,Client Manager,client@bigcorp.com,Conference Prep
+2025-06-16 10:00:00,Partner Contact,partner@partnerco.com,Inbox
+2025-06-16 15:30:00,Supplier,supplier@supplier.net,Inbox
+2025-06-17 11:00:00,Consultant,consultant@consulting.com,Inbox

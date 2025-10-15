@@ -1,0 +1,25 @@
+ReceivedTime,SenderName,SenderEmailAddress,FolderName
+2025-05-29 09:30:00,Problem User,problem.user@acme.com,Inbox
+2025-05-29 11:15:00,Another User,another.user@acme.com,Inbox
+2025-05-29 14:45:00,Test User,test.user@acme.com,Inbox
+2025-05-30 08:00:00,Null User,,Inbox
+2025-05-30 10:30:00,Empty Email User,empty@acme.com,Inbox
+2025-05-30 13:15:00,Special Char User,special@acme.com,Inbox
+2025-05-31 07:30:00,Unicode User,unicode@acme.com,Inbox
+2025-05-31 12:00:00,Long Name User,long.name.user@acme.com,Inbox
+2025-05-31 16:45:00,Short User,short@acme.com,Inbox
+2025-06-01 09:15:00,External Problem,external@problem.com,Inbox
+2025-06-01 11:45:00,Another External,another@external.org,Inbox
+2025-06-01 15:30:00,Third External,third@external.net,Inbox
+2025-06-02 08:30:00,Fourth External,fourth@external.biz,Inbox
+2025-06-02 12:15:00,Fifth External,fifth@external.info,Inbox
+2025-06-02 16:00:00,Sixth External,sixth@external.co,Inbox
+2025-06-15 10:00:00,Seventh External,seventh@external.io,Inbox
+2025-06-15 13:30:00,Eighth External,eighth@external.ai,Inbox
+2025-06-16 09:45:00,Ninth External,ninth@external.tech,Inbox
+2025-06-16 14:00:00,Tenth External,tenth@external.app,Inbox
+2025-06-17 08:15:00,Eleventh External,eleventh@external.dev,Inbox
+2025-06-18 09:00:00,Archive User,archive@acme.com,Archive
+2025-06-18 10:30:00,Draft User,draft@acme.com,Drafts
+2025-06-18 11:45:00,Spam User,spam@acme.com,Junk Email
+2025-06-18 14:20:00,Calendar User,calendar@acme.com,Calendar

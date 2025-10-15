@@ -1,0 +1,21 @@
+ReceivedTime,SenderName,SenderEmailAddress,FolderName
+2025-05-29 09:15:00,John Smith,john.smith@acme.com,Inbox
+2025-05-29 10:30:00,Sarah Johnson,sarah.johnson@acme.com,Inbox
+2025-05-29 11:45:00,Mike Wilson,mike.wilson@acme.com,Inbox
+2025-05-29 14:20:00,Alice Brown,alice.brown@acme.com,Inbox
+2025-05-30 08:30:00,David Lee,david.lee@acme.com,Inbox
+2025-05-30 09:45:00,Lisa Davis,lisa.davis@acme.com,Inbox
+2025-05-30 12:15:00,Tom Wilson,tom.wilson@acme.com,Inbox
+2025-05-30 15:30:00,Jane Smith,jane.smith@acme.com,Inbox
+2025-05-31 07:45:00,Bob Johnson,bob.johnson@acme.com,Inbox
+2025-05-31 10:20:00,Carol Brown,carol.brown@acme.com,Inbox
+2025-06-01 09:00:00,Alex Wilson,alex.wilson@acme.com,Inbox
+2025-06-01 11:30:00,Emma Davis,emma.davis@acme.com,Inbox
+2025-06-01 14:45:00,Chris Smith,chris.smith@acme.com,Inbox
+2025-06-02 08:15:00,Pat Johnson,pat.johnson@acme.com,Inbox
+2025-06-02 13:20:00,Sam Brown,sam.brown@acme.com,Inbox
+2025-06-15 10:30:00,External User,external.user@company.com,Inbox
+2025-06-15 11:45:00,Another External,another@external.com,Conference Prep
+2025-06-16 09:15:00,Third Party,third.party@vendor.net,Inbox
+2025-06-16 14:20:00,Client Contact,client@customer.org,Inbox
+2025-06-17 08:30:00,Partner Rep,partner@partner.com,Inbox
